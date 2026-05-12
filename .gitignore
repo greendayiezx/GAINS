@@ -1,0 +1,14 @@
+node_modules/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Environment variables - JANGAN COMMIT!
+.env
+.env.local
+.env.*.local
+
+*.log
+test_output*.txt
+test_full_output*.txt

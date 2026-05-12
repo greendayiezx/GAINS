@@ -1,0 +1,36 @@
+{
+  "name": "gains",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "report": "npx playwright show-report",
+    "test:dev": "cross-env ENV=dev npx playwright test",
+    "test:dev:main": "cross-env ENV=dev npx playwright test tests/scenarios/create-customer-perorangan.spec.ts",
+    "test:dev:headed": "cross-env ENV=dev npx playwright test --headed",
+    "test:staging": "cross-env ENV=staging npx playwright test",
+    "test:staging:main": "cross-env ENV=staging npx playwright test tests/scenarios/create-customer-perorangan.spec.ts",
+    "test:staging:headed": "cross-env ENV=staging npx playwright test --headed",
+    "test:production": "cross-env ENV=production npx playwright test",
+    "test:production:main": "cross-env ENV=production npx playwright test tests/scenarios/create-customer-perorangan.spec.ts",
+    "test:production:headed": "cross-env ENV=production npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "test:debug": "npx playwright test --debug",
+    "test:dev:full": "cross-env ENV=dev npx playwright test tests/scenarios/full-scenario.spec.ts",
+    "test:dev:full:headed": "cross-env ENV=dev npx playwright test tests/scenarios/full-scenario.spec.ts --headed",
+    "test:staging:full": "cross-env ENV=staging npx playwright test tests/scenarios/full-scenario.spec.ts",
+    "test:production:full": "cross-env ENV=production npx playwright test tests/scenarios/full-scenario.spec.ts",
+    "test:dev:calculator-only": "cross-env ENV=dev npx playwright test tests/scenarios/calculator-only.spec.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.3.0",
+    "cross-env": "^10.1.0",
+    "dotenv": "^17.4.2",
+    "typescript": "^5.9.3"
+  }
+}
